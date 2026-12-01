@@ -24,7 +24,7 @@ def page(title, desc, cur, body):
 <main id="main"><div class="wrap">
 {body}
 </div></main>
-<footer><div class="wrap"><nav aria-label="Footer"><a href="./">Home</a><a href="studio.html">Studio</a><a href="join.html">Join the team</a><a href="./#sources">Sources and rights</a></nav>
+<footer><div class="wrap"><nav aria-label="Footer"><a href="./">Home</a><a href="studio.html">Studio</a><a href="join.html">Join the team</a><a href="./#sources">Sources and rights</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
 Koru Reader is a third-party reader. It displays content from third-party sites and doesn't host, upload or own the series it displays from them. All series, artwork and names belong to their creators and rights holders.<p>Visits are counted once a day per browser, through the free counter Abacus. Downloads are counted by GitHub. No cookies.</p></div></footer>
 <script src="app.js" defer></script>
 </body>
@@ -75,7 +75,10 @@ join = page('Join the Koru team', 'Volunteer roles on the Koru team: what each o
 <section class="prose" style="padding-top:0"><h2>Who can take part</h2><ul class="mu"><li>You're 18 or over.</li><li>You can give some hours most weeks, and say so when you can't.</li><li>You keep private things private, and you treat people well.</li><li>You're allowed to volunteer where you live.</li></ul>
 <h2>How people are chosen</h2><p class="mu">Everyone is looked at the same way, by people. A score never decides on its own. We look at reliability, communication, relevant skills, availability, professional conduct, confidentiality, finishing what you're given, and understanding how early Koru still is.</p>
 <h2>How it will work</h2><ol class="steps"><li><b>Apply</b> with a short form.</li><li><b>Review.</b> Someone on the team reads it. They may ask for more, give a small task, or ask to talk.</li><li><b>Answer.</b> Accepted, waitlisted or not this time. You can withdraw at any point.</li><li><b>Trial period</b>, about 30 days, with a supervisor, guidelines and a checklist. Sensitive access isn't given at the start.</li><li><b>Team member</b>, if it works out for both sides. Either side can stop at any time.</li></ol>
-<h2>Your information</h2><p class="mu">The form will ask for your name, email, country, the role you'd like, your experience, why you want to join, and when you're free. Only the people who review applications will be able to see it, and it's never public. We won't ask for passwords, GitHub tokens, ID documents or bank details. If anyone does, it isn't us.</p><p class="mu">The full privacy notice comes before the form opens. Until then there's nowhere to apply.</p></section>''')
-for n, t in (('index', index), ('studio', studio), ('join', join)):
+<h2>Your information</h2><p class="mu">The form will ask for your name, email, country, the role you'd like, your experience, why you want to join, and when you're free. Only the people who review applications will be able to see it, and it's never public. We won't ask for passwords, GitHub tokens, ID documents or bank details. If anyone does, it isn't us.</p><p class="mu">More in the <a href="privacy.html">privacy page</a>. The form isn't open, so there's nowhere to apply yet.</p></section>''')
+legal = lambda f, title, lead: page(title + ' · Koru', lead, f + '.html', f'<article class="prose legal"><h1>{title}</h1><p>{lead}</p>' + open('legal/' + f + '.txt', encoding='utf-8').read() + '</article>')
+privacy = legal('privacy', 'Privacy', 'What Koru keeps, why, and what you can do about it.')
+terms = legal('terms', 'Terms of use', 'The rules for using Koru.')
+for n, t in (('index', index), ('studio', studio), ('join', join), ('privacy', privacy), ('terms', terms)):
     open(n + '.html', 'w', encoding='utf-8', newline='\n').write(t)
 print('android shots:', [f for f, _ in AND], 'chat:', has('chat'))

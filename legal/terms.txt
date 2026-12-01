@@ -1,0 +1,31 @@
+<p>In effect from 1 December 2026. These are the rules for Koru Reader, Koru Studio, Koru accounts and this website. Using them means you agree.</p>
+<h2>Who this is with</h2>
+<p>You and B0nX, an independent developer, called Koru here. Contact: <a href="mailto:clippilot.support@gmail.com">clippilot.support@gmail.com</a>.</p>
+<h2>Who can use it</h2>
+<p>You need to be 13 or over for an account or chat, or older where your country says so. Under the age of adulthood, a parent or guardian has to agree. Studio and the Koru team are for people aged 18 and over.</p>
+<h2>What Koru Reader is</h2>
+<p>A third-party reader. It shows content from third-party sites. Koru doesn't host, upload or own those series, isn't affiliated with those sites, and gives you no rights in them. They belong to their creators and rights holders. Chapters a site marks as paid or locked stay locked. Those sites have their own terms, and can change, block access or close at any time. Please support creators and official releases.</p>
+<h2>What we ask of you</h2>
+<ul><li>Follow the law where you live, and respect creators' rights.</li><li>Don't use Koru to get around a paywall, lock or block.</li><li>Don't sell, republish or share copies of chapters.</li><li>Don't attack, overload or copy from Koru's server or the sites it shows.</li><li>Don't pretend to be someone else, and don't use someone else's account or Team ID.</li></ul>
+<h2>Chat and profiles</h2>
+<p>Not allowed: harassment, threats or hate; sexual content involving minors, ever; sharing private information about others; scams, spam and harmful files; content you have no right to share. Report what breaks these rules in the app. We can remove content, or limit or end an account. For serious cases we do it straight away and may tell the authorities.</p>
+<h2>Your account</h2>
+<p>You sign in with GitHub, Google or, on the team, a Team ID. Keep it safe. GitHub and Google make separate Koru accounts. You can stop at any time and ask for deletion. We can suspend or end an account that breaks these rules. Where we can, we say why, and you can ask us to look again.</p>
+<h2>What you post</h2>
+<p>It stays yours. You let Koru store it and show it to the people you send it to, or to everyone if you make it public, only so Koru works. That ends when it's deleted, except for copies others already have and backups until they run out.</p>
+<h2>Publishing in Studio</h2>
+<p>Studio isn't open yet. These rules apply when it is.</p>
+<ul><li>You keep your work. Uploading gives Koru only what it needs to store, check and show it as you chose.</li><li>You confirm you made it, or have the rights, and that it follows the law and these rules.</li><li>A person reviews a work before readers see it. A review isn't a promise to publish.</li><li>You can ask for a work to be taken down. Koru can pause or remove a work that breaks the rules, or over a rights complaint.</li><li>Publishing is free and unpaid. There is no promise of readers or income. Payments, payouts, Market, Events and Koru Originals aren't open. Anything like that would need its own signed agreement.</li><li>Nothing in Studio is a signed contract. Contract drafts there aren't binding.</li></ul>
+<h2>The Koru team</h2>
+<p>Applications aren't open yet. These rules apply when they are.</p>
+<p>Taking part is voluntary and unpaid: no salary, no share of advertising money, no creator payout, no promise of a job or payment later. Either side can stop at any time. Team members keep what they see private, also after they leave.</p>
+<h2>Rights complaints</h2>
+<p>If your work is on Koru's server, or shown through Koru, and you want something done, write to <a href="mailto:clippilot.support@gmail.com">clippilot.support@gmail.com</a> with: who you are, the work, where you saw it, what you want, that you believe in good faith it isn't allowed, that what you say is true, and your name as a signature. We can remove things from Koru's server, and can take a series or source out of the app with an update. We can't remove anything from other sites. If something of yours was removed by mistake, write to the same address. We end accounts that break others' rights again and again.</p>
+<h2>Price</h2>
+<p>Koru is free. If that ever changes for something, you'll be told first and nothing is charged without your yes.</p>
+<h2>No guarantees</h2>
+<p>Koru is made with care but comes as it is. It can have faults, lose data, change or stop. Keep your own copies of what matters. As far as the law allows, Koru isn't responsible for third-party sites, or for indirect losses. Nothing here takes away rights the law gives you that can't be signed away.</p>
+<h2>Law and disputes</h2>
+<p>The law and courts of the country Koru is run from apply, unless the law where you live says otherwise. Please write to us first. Most things can be fixed that way.</p>
+<h2>Changes</h2>
+<p>If these rules change in a way that matters, we say so here and in the app's update notes at least 14 days before. If you don't agree, you can stop using Koru and ask for deletion.</p>
