@@ -37,6 +37,12 @@ nav a:hover,nav a[aria-current]{color:var(--tx)}
 .cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
 .win{border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 90px -30px rgba(0,0,0,.8),0 0 90px -30px var(--g1);background:#0b0a20}
 .win img{display:block;width:100%;height:auto}
+.counts{display:flex;justify-content:center;gap:14px;margin:26px 0 0}
+.counts div{display:flex;flex-direction:column-reverse;min-width:128px;padding:10px 20px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.06)}
+.counts div[hidden]{display:none}
+.counts dd{margin:0;font-size:26px;font-weight:700;line-height:1.2;font-variant-numeric:tabular-nums}
+.counts dt{color:var(--mu);font-size:14px}
+footer p{margin:10px 0 0}
 .hero .win{margin:46px auto 0}
 section{padding:66px 0}
 .two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:44px;align-items:center}
