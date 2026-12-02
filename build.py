@@ -35,7 +35,7 @@ AN = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M
 PEN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m4 20 1-5L16 4l4 4L9 19z"/></svg>'
 win = lambda c='main': f'<a class="btn {c}" data-dl="win" href="{REL}/download/v1.8.3/Koru-Setup-1.8.3.exe">{WI}<span>Download for Windows<small>Version 1.8.3</small></span></a>'
 apk = lambda c='': f'<a class="btn {c}" data-dl="android" href="{REL}/latest/download/Koru.apk">{AN}<span>Download for Android<small>APK file</small></span></a>'
-stu = lambda: f'<a class="btn off" data-dl="studio" aria-disabled="true">{PEN}<span>Studio isn\'t out yet<small>For Windows</small></span></a>'
+stu = lambda: f'<a class="btn" data-dl="studio" href="{REL}/download/studio-v1.0.0/Koru-Studio-Setup-1.0.0.exe">{PEN}<span>Download Studio<small>Version 1.0.0, for Windows</small></span></a>'
 shot = lambda f, alt, lazy=' loading="lazy"': f'<div class="win"><img src="img/{f}.webp" width="1440" height="900" alt="{alt}"{lazy}></div>'
 has = lambda f: os.path.exists(f'img/{f}.webp')
 phone = lambda f, alt, c='': f'<div class="phone{c}"><img src="img/{f}.webp" width="720" height="1640" loading="lazy" alt="{alt}"></div>'
