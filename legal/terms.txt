@@ -15,8 +15,8 @@
 <p>It stays yours. You let Koru store it and show it to the people you send it to, or to everyone if you make it public, only so Koru works. That ends when it's deleted, except for copies others already have and backups until they run out.</p>
 <h2>Publishing in Studio</h2>
 <ul><li>You keep your work. Uploading gives Koru only what it needs to store, check and show it as you chose.</li><li>You confirm you made it, or have the rights, and that it follows the law and these rules.</li><li>A person reviews a work before readers see it. A review isn't a promise to publish.</li><li>You can ask for a work to be taken down. Koru can pause or remove a work that breaks the rules, or over a rights complaint.</li><li>Publishing is free and unpaid. There is no promise of readers or income. Payments, payouts, Market, Events and Koru Originals aren't open. Anything like that would need its own signed agreement.</li><li>Nothing in Studio is a signed contract. Contract drafts there aren't binding.</li></ul>
-<h2>The Koru team</h2>
-<p>Applications aren't open yet. These rules apply when they are.</p>
+<h2 id="team">The Koru team</h2>
+<p>Applications opened on 2 December 2026. These rules apply to everyone who applies or takes part.</p>
 <p>Taking part is voluntary and unpaid: no salary, no share of advertising money, no creator payout, no promise of a job or payment later. Either side can stop at any time. Team members keep what they see private, also after they leave.</p>
 <h2>Rights complaints</h2>
 <p>If your work is on Koru's server, or shown through Koru, and you want something done, write to <a href="mailto:clippilot.support@gmail.com">clippilot.support@gmail.com</a> with: who you are, the work, where you saw it, what you want, that you believe in good faith it isn't allowed, that what you say is true, and your name as a signature. We can remove things from Koru's server, and can take a series or source out of the app with an update. We can't remove anything from other sites. If something of yours was removed by mistake, write to the same address. We end accounts that break others' rights again and again.</p>
