@@ -23,8 +23,9 @@
 <p><b>Pictures and voice messages</b> can be opened by anyone who has their long random address. <b>Chats aren't end-to-end encrypted:</b> whoever runs the server could technically read them. We open them only to deal with a report, keep people safe, fix a fault, or when the law requires it.</p>
 
 <h2>Making comics and the Koru team</h2>
-<p>Studio and team applications aren't open yet. This is how they work when they are.</p>
+<p>Koru Studio opened on 2 December 2026. Team applications aren't open yet.</p>
 <p>If you use Koru Studio: your creator page, works, submissions, rights records and contract drafts are kept. A work you haven't submitted is yours alone to open. The team sees what you submit, and the records it was given to check. Readers see what you publish.</p>
+<p>Drawings made in Forge, Studio's drawing part, are saved on your computer and, unless you switch it off in Studio's settings, on Koru's server so you can open them on another computer. Nobody on the team can open them in Studio, but they aren't end-to-end encrypted. The last five saves are kept. A deleted project can be brought back for 30 days, and is then removed.</p>
 <p>If you apply to the team: what you write is only for the people who review applications. After a no or a withdrawal it's deleted after 180 days. Opening an application is written down.</p>
 <p>Decisions by the team are kept in a log.</p>
 
