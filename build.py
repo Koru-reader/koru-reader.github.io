@@ -33,9 +33,9 @@ Koru Reader is a third-party reader. It displays content from third-party sites 
 WI = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3zm8.5-1.2L21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zm8.5 0H21V21l-9.5-1.3z"/></svg>'
 AN = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.2 9.2 5.5 6.3l.9-.5 1.7 3a9.6 9.6 0 0 1 7.8 0l1.7-3 .9.5-1.7 2.9A8.4 8.4 0 0 1 21 16H3a8.4 8.4 0 0 1 4.2-6.8ZM8 13.4a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></svg>'
 PEN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m4 20 1-5L16 4l4 4L9 19z"/></svg>'
-win = lambda c='main': f'<a class="btn {c}" data-dl="win" href="{REL}/download/v1.8.9/Koru-Setup-1.8.9.exe">{WI}<span>Download for Windows<small>Version 1.8.9</small></span></a>'
+win = lambda c='main': f'<a class="btn {c}" data-dl="win" href="{REL}/download/v1.9.0/Koru-Setup-1.9.0.exe">{WI}<span>Download for Windows<small>Version 1.9.0</small></span></a>'
 apk = lambda c='': f'<a class="btn {c}" data-dl="android" href="{REL}/latest/download/Koru.apk">{AN}<span>Download for Android<small>APK file</small></span></a>'
-stu = lambda: f'<a class="btn" data-dl="studio" href="{REL}/download/studio-v1.0.2/Koru-Studio-Setup-1.0.2.exe">{PEN}<span>Download Studio<small>Version 1.0.2, for Windows</small></span></a>'
+stu = lambda: f'<a class="btn" data-dl="studio" href="{REL}/download/studio-v1.0.3/Koru-Studio-Setup-1.0.3.exe">{PEN}<span>Download Studio<small>Version 1.0.3, for Windows</small></span></a>'
 shot = lambda f, alt, lazy=' loading="lazy"': f'<div class="win"><img src="img/{f}.webp" width="1440" height="900" alt="{alt}"{lazy}></div>'
 has = lambda f: os.path.exists(f'img/{f}.webp')
 phone = lambda f, alt, c='': f'<div class="phone{c}"><img src="img/{f}.webp" width="720" height="1640" loading="lazy" alt="{alt}"></div>'
