@@ -11,11 +11,22 @@ const show = (what, n) => { for (const d of document.querySelectorAll(`[data-cou
     show('visits', n);
   } catch {}
 })();
+// Downloads: a click on a download button on this site, once a day per browser (GitHub's own count also has every
+// in-app update and every check of a release, so it isn't a count of people).
+(async () => {
+  const day = new Date().toISOString().slice(0, 10), KEY = 'koru-dl', live = location.hostname === 'koru-reader.github.io' && !navigator.webdriver;
+  const url = what => `https://abacus.jasoncameron.dev/${what}/koru-reader.github.io/downloads`;
+  try { const r = await fetch(url('get')); if (r.ok) { const n = (await r.json()).value; if (n > 0) show('downloads', n); } } catch {}
+  document.addEventListener('click', e => {
+    if (!live || !e.target.closest('[data-dl]')) return;
+    try { if (localStorage.getItem(KEY) === day) return; localStorage.setItem(KEY, day); } catch {}
+    fetch(url('hit'), { keepalive: true }).catch(() => {});
+  });
+})();
 // Finds the newest downloads on GitHub. Without it (or without GitHub answering) the links already in the page still work.
 (async () => {
   let list;
   try { const r = await fetch('https://api.github.com/repos/Koru-reader/koru-reader.github.io/releases?per_page=40'); if (!r.ok) return; list = await r.json(); } catch { return; }
-  show('downloads', list.flatMap(r => r.assets).filter(a => /\.(exe|apk)$/.test(a.name)).reduce((n, a) => n + a.download_count, 0));
   const num = v => v.split('.').map(Number), order = (x, y) => { const a = num(x.v), b = num(y.v); return b[0] - a[0] || b[1] - a[1] || b[2] - a[2]; };
   const pick = (tag, file) => list.filter(r => !r.draft && !r.prerelease && tag.test(r.tag_name))
     .map(r => ({ v: tag.exec(r.tag_name)[1], a: r.assets.find(a => file.test(a.name)) })).filter(x => x.a).sort(order)[0];
