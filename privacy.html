@@ -16,7 +16,7 @@
 <div class="orbs" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="wrap"><nav aria-label="Main"><a class="logo" href="./"><img src="icon.svg" alt="" width="36" height="36">KORU</a><a href="./#reader">Reader</a><a href="studio.html">Studio</a><a href="join.html">Join the team</a><a href="./#download">Download</a></nav></div>
 <main id="main"><div class="wrap">
-<article class="prose legal"><h1>Privacy</h1><p>What Koru keeps, why, and what you can do about it.</p><p>In effect from 1 December 2026.</p>
+<article class="prose legal"><h1>Privacy</h1><p>What Koru keeps, why, and what you can do about it.</p><p>In effect from 1 December 2026. Last changed 4 December 2026 (two-step sign-in, comments on chapters, daily totals).</p>
 <h2>Who is behind Koru</h2>
 <p>Koru is run by B0nX, an independent developer. Questions about your information: <a href="mailto:koru.support@gmail.com">koru.support@gmail.com</a>.</p>
 <h2>The short version</h2>
@@ -25,17 +25,19 @@
 <h2>Without an account</h2>
 <p>Your library, history, ratings, notes, stats, settings and saved chapters are on your device. Koru still goes on the internet: it asks the sites you read from for lists, covers and pages, and GitHub for updates. Those sites see your IP address and what was asked for, like any website you visit.</p>
 <p>When you read a series published through Koru itself, Koru counts a view and whether the chapter was finished, using a random code made new every day. The code and what it's mixed with are deleted when the next day starts, so nobody can be followed from day to day. Your IP address isn't stored. Nothing is counted in incognito.</p>
-<p><b>Counting readers.</b> From version 1.8.2, Koru on Windows and Android tells its server when it's opened for the first time in a day, a week and a month, and whether it's Windows or Android. Nothing else is sent: no account, no code for you or your device, nothing about what you read. The server only adds one to a number, and only the Koru team sees the numbers, in Koru Studio. To keep made-up visits out, a scrambled form of your network address is kept for that day and deleted when counting starts the next day. The address itself isn't stored. Nothing is sent in incognito, and team members aren't counted. You can switch it off in Settings, under Library &amp; sync, with Count me.</p>
+<p><b>Counting readers.</b> From version 1.8.2, Koru on Windows and Android tells its server when it's opened for the first time in a day, a week and a month, and whether it's Windows or Android. Nothing else is sent: no account, no code for you or your device, nothing about what you read. The server only adds one to a number, and only the Koru team sees the numbers, in Koru Studio. To keep made-up visits out, a scrambled form of your network address is kept for that day and deleted when counting starts the next day. The address itself isn't stored. From version 1.9.3 it also sends, once a day, the totals of a finished day on that device: minutes read, chapters finished, how often the reader was opened, how many errors happened, and which pages were opened (from a fixed list, like Library or Chat). These are only added to everyone's totals for that day; nothing says which device or person sent them. The very first count from a new install says it's new. Nothing is sent in incognito, and team members aren't counted. You can switch all of it off in Settings, under Library &amp; sync, with Count me.</p>
 
 <h2>With an account</h2>
 <div class="tw"><table><tr><th>What</th><th>Why</th></tr>
 <tr><td><b>GitHub sign-in:</b> your GitHub number, username, display name and picture address</td><td>To know it's you and show you to friends</td></tr>
 <tr><td><b>Google sign-in:</b> only Google's account number. Your Google name is offered once as a suggestion and isn't stored. No email</td><td>To know it's you</td></tr>
 <tr><td><b>Koru ID sign-in:</b> your Koru ID, and a scrambled form of the password you picked, mixed with a secret kept apart from it. Never the password itself. No email</td><td>To know it's you</td></tr>
+<tr><td><b>Two-step sign-in</b> (if you turn it on): the key your authenticator app uses, locked with a secret kept apart from it, and scrambled forms of your backup codes</td><td>To ask for a code when you sign in</td></tr>
 <tr><td><b>Sign-ins:</b> a scrambled copy of the sign-in key, the device's name, when it was made and last used. They end after 30 days without use, and after 180 days at most</td><td>To keep you signed in</td></tr>
 <tr><td><b>Your saved library:</b> library, likes, bookmarks, history, read marks, ratings, notes, shelves, stats, streaks and looks, one file per device, for the ten devices used last</td><td>To bring it back on your other devices. You can turn it off in Settings</td></tr>
 <tr><td><b>Profile:</b> name, picture, banner, bio, pronouns, status and reading totals</td><td>Shown to friends, and parts of it to people who search your name</td></tr>
 <tr><td><b>Friends, requests and blocks</b></td><td>So friend lists and blocking work</td></tr>
+<tr><td><b>Comments on chapters:</b> what you write, when, and which chapter. Anyone can read them with your name and picture. Reports on comments, with their reason, go to the Koru team</td><td>So comments and their moderation work. Delete yours any time</td></tr>
 <tr><td><b>Chats:</b> messages, reactions, pictures, voice messages, and when you were last online</td><td>So chats work</td></tr>
 <tr><td><b>Reports</b> you send, with the message reported</td><td>To keep people safe</td></tr></table></div>
 <p>People can find you by the start of your username or Koru name. Your place in a chapter is shared only while you read together, and isn't saved on the server.</p>
