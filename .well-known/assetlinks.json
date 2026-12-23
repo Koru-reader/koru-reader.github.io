@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.koru.reader",
+      "sha256_cert_fingerprints": ["E1:A6:9F:47:3F:44:EC:F8:06:54:98:A7:58:7F:FF:BF:F1:14:F6:D8:57:F1:14:00:C8:9B:BE:ED:C7:CD:88:52"]
+    }
+  }
+]

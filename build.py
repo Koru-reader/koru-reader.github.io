@@ -1,4 +1,4 @@
-import os
+import os, re
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 REL = 'https://github.com/Koru-reader/koru-reader.github.io/releases'
 NAV = [('./#reader', 'Reader'), ('studio.html', 'Studio'), ('join.html', 'Join the team'), ('./#download', 'Download')]
@@ -33,7 +33,7 @@ Koru Reader is a third-party reader. It displays content from third-party sites 
 WI = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3zm8.5-1.2L21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zm8.5 0H21V21l-9.5-1.3z"/></svg>'
 AN = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.2 9.2 5.5 6.3l.9-.5 1.7 3a9.6 9.6 0 0 1 7.8 0l1.7-3 .9.5-1.7 2.9A8.4 8.4 0 0 1 21 16H3a8.4 8.4 0 0 1 4.2-6.8ZM8 13.4a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></svg>'
 PEN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m4 20 1-5L16 4l4 4L9 19z"/></svg>'
-win = lambda c='main': f'<a class="btn {c}" data-dl="win" href="{REL}/download/v2.3.1/Koru-Setup-2.3.1.exe">{WI}<span>Download for Windows<small>Version 2.3.1</small></span></a>'
+win = lambda c='main': f'<a class="btn {c}" data-dl="win" href="{REL}/download/v2.4.0/Koru-Setup-2.4.0.exe">{WI}<span>Download for Windows<small>Version 2.4.0</small></span></a>'
 apk = lambda c='': f'<a class="btn {c}" data-dl="android" href="{REL}/latest/download/Koru.apk">{AN}<span>Download for Android<small>APK file</small></span></a>'
 stu = lambda: f'<a class="btn" data-dl="studio" href="{REL}/download/studio-v1.0.14/Koru-Studio-Setup-1.0.14.exe">{PEN}<span>Download Studio<small>Version 1.0.14, for Windows</small></span></a>'
 shot = lambda f, alt, lazy=' loading="lazy"': f'<div class="win"><img src="img/{f}.webp" width="1440" height="900" alt="{alt}"{lazy}></div>'
@@ -76,6 +76,13 @@ join = page('Join the Koru team', 'Volunteer roles on the Koru team: what each o
 <h2>How people are chosen</h2><p class="mu">Everyone is looked at the same way, by people. A score never decides on its own. We look at reliability, communication, relevant skills, availability, professional conduct, confidentiality, finishing what you're given, and understanding how early Koru still is.</p>
 <h2>How it works</h2><ol class="steps"><li><b>Apply</b> with a short form.</li><li><b>Review.</b> Someone on the team reads it. They may ask for more, give a small task, or ask to talk.</li><li><b>Answer.</b> Accepted, waitlisted or not this time. You can withdraw at any point.</li><li><b>Sign in.</b> If you're accepted, we send you a Team ID privately. Download <a href="studio.html">Koru Studio</a>, open it, choose Sign in with Team ID and paste it. Use it within 7 days: after that it stops working and you'd have to ask for a new one.</li><li><b>Trial period</b>, about 30 days, with a supervisor, guidelines and a checklist. Sensitive access isn't given at the start.</li><li><b>Team member</b>, if it works out for both sides. Either side can stop at any time.</li></ol>
 <h2>Your information</h2><p class="mu">The form asks for your name, email, country, the role you'd like, your experience, why you want to join, and when you're free. Only the people who review applications can see it, and it's never public. We won't ask for passwords, GitHub tokens, ID documents or bank details. If anyone does, it isn't us.</p><p class="mu">More in the <a href="privacy.html">privacy page</a>. <a href="apply.html">Apply here</a>.</p></section>''')
+# A Koru link's page (s/#...): what was shared is after the #, read in the browser by s/s.js. It lives one folder down, so its links go up one.
+share = page('Shared from Koru', 'Open this series in Koru, a manga and manhwa reader for Windows and Android.', 's/', f'''
+<section class="shared"><div class="glass"><div class="cov"><img id="fox" src="icon.svg" alt="" width="256" height="256"><img id="cover" alt="" hidden></div>
+<div><h1 id="title">Shared from Koru</h1><p class="mu" id="lead">Open this series in Koru, a manga and manhwa reader for Windows and Android.</p>
+<div class="cta"><a class="btn main" id="open" href="#" hidden>Open in Koru</a></div><p class="mu small" id="hint" role="status" hidden>Nothing happened? Links need Koru 2.4 or newer. Get it below, open it once, then press the button again.</p>
+<h2>Don't have Koru yet?</h2><div class="cta get">{win('')}{apk()}</div><noscript><p class="mu">This page needs JavaScript to show what was shared.</p></noscript></div></div></section>''')
+share = re.sub(r'(href|src)="(?!https?:|#)(?:\./)?([^"]*)"', r'\1="../\2"', share).replace('<meta name="theme-color"', '<meta name="robots" content="noindex">\n<meta name="referrer" content="no-referrer">\n<meta property="og:image" content="https://koru-reader.github.io/img/koru-icon.png">\n<meta name="theme-color"', 1).replace('<script src="../app.js" defer></script>', '<script src="../app.js" defer></script>\n<script src="s.js" defer></script>')
 legal = lambda f, title, lead: page(title + ' · Koru', lead, f + '.html', f'<article class="prose legal"><h1>{title}</h1><p>{lead}</p>' + open('legal/' + f + '.txt', encoding='utf-8').read() + '</article>')
 privacy = legal('privacy', 'Privacy', 'What Koru keeps, why, and what you can do about it.')
 terms = legal('terms', 'Terms of use', 'The rules for using Koru.')
@@ -115,6 +122,6 @@ helpp = page('Install Koru, updates and staying safe', 'How to install Koru on W
 <p class="mu">Read the <a href="./#download">download section</a> again, or see what Koru keeps in the <a href="privacy.html">privacy notice</a>.</p>
 </section>
 """)
-for n, t in (('index', index), ('studio', studio), ('join', join), ('privacy', privacy), ('terms', terms), ('help', helpp)):
+for n, t in (('index', index), ('s/index', share), ('studio', studio), ('join', join), ('privacy', privacy), ('terms', terms), ('help', helpp)):
     open(n + '.html', 'w', encoding='utf-8', newline='\n').write(t)
 print('android shots:', [f for f, _ in AND], 'chat:', has('chat'))
